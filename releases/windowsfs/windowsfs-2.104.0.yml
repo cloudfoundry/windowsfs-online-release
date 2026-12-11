@@ -1,0 +1,42 @@
+name: windowsfs
+version: 2.104.0
+commit_hash: 1e1a715
+uncommitted_changes: false
+jobs:
+- name: windows2019fs
+  version: 3814aed47c68534b392f2f235b26d202db9c71450b0630aec322cbb83a85863c
+  fingerprint: 3814aed47c68534b392f2f235b26d202db9c71450b0630aec322cbb83a85863c
+  sha1: sha256:ede57f50f6d8003d9c7c5ec19267a690afb8994af325ea5f07cfefc3f8c98a75
+  packages:
+  - windows2019fs
+  - hydrate
+- name: windows2019fs-smoke-test
+  version: 480420a85190e2b48f721d89de2e8288b16a6a231543860955edf52f65856992
+  fingerprint: 480420a85190e2b48f721d89de2e8288b16a6a231543860955edf52f65856992
+  sha1: sha256:339243f932a8a60a6415f75cdd92629e294be56e4395d9158d4418905438eb77
+  packages:
+  - windows2019fs
+  - hydrate
+packages:
+- name: golang-1.27-windows
+  version: 08a0224079aa0d2d3d4a21ffd6359b076dadb3f676473ff9645f43aa6b613f60
+  fingerprint: 08a0224079aa0d2d3d4a21ffd6359b076dadb3f676473ff9645f43aa6b613f60
+  sha1: sha256:510d909a59b3902e91c143d249fd9d611141f4b89b15a80e020c4bae9458a369
+  dependencies: []
+- name: hydrate
+  version: a82c453d6601b720b5df78dc60de015895cecf1e933b5f19859fd2049fbdf4f4
+  fingerprint: a82c453d6601b720b5df78dc60de015895cecf1e933b5f19859fd2049fbdf4f4
+  sha1: sha256:328e805d7223925dfc46b969eb2aa7454f6241cda9a2bc589b5a8079199f348e
+  dependencies:
+  - golang-1.27-windows
+- name: windows2019fs
+  version: 93fc080df26b65d0886de5dcca7656b624e1953e99f420b412bcbe69525825e5
+  fingerprint: 93fc080df26b65d0886de5dcca7656b624e1953e99f420b412bcbe69525825e5
+  sha1: sha256:6b16df6b40d6f91cf45dfbf84464000f2afda7963cd0049053df508d2075b12d
+  dependencies:
+  - hydrate
+license:
+  version: a3e03417a7267fe116ddf6eb56ce42ec62919749aca4fb1b333127ab4668cc0d
+  fingerprint: a3e03417a7267fe116ddf6eb56ce42ec62919749aca4fb1b333127ab4668cc0d
+  sha1: sha256:0cc4631e40e76645c9c4fff90dedd6df830732bae6007f1db58429966a8a58a6
+no_compression: false
